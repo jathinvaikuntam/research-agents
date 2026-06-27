@@ -1,0 +1,6 @@
+streamlit
+google-genai
+beautifulsoup4
+duckduckgo_search
+requests
+python-dotenv
